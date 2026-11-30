@@ -83,7 +83,7 @@
       "title": "Overview of agent identities in Microsoft Entra",
       "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-identities"
     },
-    "listings": ["entra-agent-id", "erc-8004", "anp", "skyfire", "agntcy", "visa-trusted-agent-protocol", "x401", "servicenow-ai-passport", "ibm-agent-identity", "descope-envoy", "agentic-identity-broker", "agent-name-service"],
+    "listings": ["entra-agent-id", "erc-8004", "anp", "skyfire", "agntcy", "visa-trusted-agent-protocol", "x401", "servicenow-ai-passport", "ibm-agent-identity", "descope-envoy", "agentic-identity-broker", "agent-name-service", "openid-aauth", "mas-know-your-agent"],
     "related": ["agent-id", "agntcy", "did", "erc-8004", "know-your-agent", "kyapay", "token-exchange", "web-bot-auth"],
     "last_verified": "2026-11-16",
     "updates": [
@@ -175,7 +175,7 @@
       "title": "Tempo Wallet agent documentation",
       "url": "https://tempo.xyz/developers/docs/wallet/recipes"
     },
-    "listings": ["tempo-wallet", "coinbase-agentic-wallet", "metamask-agent-wallet", "polygon-agent-cli", "stabletrust-api", "kite-agent-passport", "circle-agent-wallets", "binance-agentic-wallet", "coinbase-wallet-mcp", "chatgpt-wallet", "coinstancy-agentic-bank", "lightspark-agent-accounts", "visa-cli"],
+    "listings": ["tempo-wallet", "coinbase-agentic-wallet", "metamask-agent-wallet", "polygon-agent-cli", "stabletrust-api", "kite-agent-passport", "circle-agent-wallets", "binance-agentic-wallet", "coinbase-wallet-mcp", "chatgpt-wallet", "coinstancy-agentic-bank", "lightspark-agent-accounts", "visa-cli", "altana", "cashfree-wallet"],
     "related": ["kyapay", "machine-payments-protocol", "spend-limit", "agent-checkout"],
     "last_verified": "2026-11-18",
     "updates": [
@@ -210,7 +210,7 @@
       "title": "Crossmint Agent Checkouts",
       "url": "https://docs.crossmint.com/agents/checkouts"
     },
-    "listings": ["agentcard-opencommerce", "crossmint-agent-checkout", "shop-mcp", "kernel-agent-payments", "chatgpt-wallet", "zinc", "paypal-agentic-virtual-card"],
+    "listings": ["agentcard-opencommerce", "crossmint-agent-checkout", "shop-mcp", "kernel-agent-payments", "chatgpt-wallet", "zinc", "paypal-agentic-virtual-card", "adyen-agentic"],
     "related": ["agent-wallet", "ucp", "spend-request", "idempotency-key"],
     "last_verified": "2026-11-16",
     "updates": [
@@ -535,7 +535,8 @@
       "incode-know-your-agent",
       "agentic-mobile-protocol",
       "visa-cli",
-      "t54-trustline"
+      "t54-trustline",
+      "shufti-know-your-agent"
     ],
     "related": ["agent-id", "agent-identity", "erc-8004", "kyapay", "web-bot-auth"],
     "last_verified": "2026-11-18",
@@ -1030,9 +1031,9 @@
       "title": "Coinbase documentation for how x402 works",
       "url": "https://docs.cdp.coinbase.com/x402/how-it-works"
     },
-    "listings": ["x402", "nevermined", "payai-x402-facilitator", "fireblocks-agentic-payments", "coinbase-x402-facilitator", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator"],
+    "listings": ["x402", "nevermined", "payai-x402-facilitator", "fireblocks-agentic-payments", "coinbase-x402-facilitator", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator", "goplausible-x402-facilitator", "built-on-stellar-x402-facilitator", "bank-of-ai-x402-facilitator"],
     "related": ["x402"],
-    "last_verified": "2026-11-05",
+    "last_verified": "2026-11-27",
     "updates": [
       {
         "date": "2026-11-03",
@@ -1045,6 +1046,10 @@
       {
         "date": "2026-11-05",
         "detail": "Page title question set to What is a payment facilitator?"
+      },
+      {
+        "date": "2026-11-27",
+        "detail": "Added GoPlausible x402 Facilitator and Built on Stellar x402 Facilitator to the listings for this term."
       }
     ]
   },
@@ -1232,7 +1237,7 @@
       "title": "Coinbase documentation for how x402 works",
       "url": "https://docs.cdp.coinbase.com/x402/how-it-works"
     },
-    "listings": ["x402", "nevermined", "coinbase-agentic-wallet", "hedera-agent-accounts", "metamask-agent-wallet", "polygon-agent-cli", "sui-agentic-payments", "mastercard-agent-pay", "concordium-agent-registry", "px402", "payai-x402-facilitator", "kite-agent-passport", "fireblocks-agentic-payments", "cloudflare-monetization-gateway", "coinbase-x402-facilitator", "binance-agentic-wallet", "circle-managed-agentic-payments", "coinbase-wallet-mcp", "coinstancy-agentic-bank", "orthogonal", "amazon-bedrock-agentcore-payments", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator"],
+    "listings": ["x402", "nevermined", "coinbase-agentic-wallet", "hedera-agent-accounts", "metamask-agent-wallet", "polygon-agent-cli", "sui-agentic-payments", "mastercard-agent-pay", "concordium-agent-registry", "px402", "payai-x402-facilitator", "kite-agent-passport", "fireblocks-agentic-payments", "cloudflare-monetization-gateway", "coinbase-x402-facilitator", "binance-agentic-wallet", "circle-managed-agentic-payments", "coinbase-wallet-mcp", "coinstancy-agentic-bank", "orthogonal", "amazon-bedrock-agentcore-payments", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator", "bank-of-ai-x402-facilitator"],
     "related": ["http-402", "payment-facilitator"],
     "last_verified": "2026-11-18",
     "updates": [

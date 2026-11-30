@@ -1,7 +1,7 @@
 {
   "title": "Agent spend controls compared",
   "added": "2026-10-19",
-  "updated": "2026-11-02",
+  "updated": "2026-11-30",
   "rows": [
     {
       "product": "Agent Vault",
@@ -10,42 +10,49 @@
         "value": "Yes",
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The overview states caps per transaction, per day, per week, and per rolling 30 days."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The same overview states per day, per week, and per rolling 30 day caps."
       },
       "allowlist": {
         "value": "Partial",
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Users can block sites. An allow only list of sites is described for Enterprise."
       },
       "approval_threshold": {
         "value": "Yes",
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Above an amount the account holder chooses, checkout waits for a yes."
+      },
+      "human_approves": {
+        "value": "Dashboard or email link",
+        "source_url": "https://docs.agentvault.io/dashboard/approvals-and-notifications.md",
+        "source_title": "Approvals and notifications",
+        "checked": "2026-11-30",
+        "note": "A purchase approval appears as a dashboard banner with Approve and Deny. It also appears on the Approval needed page linked from email. Email, desktop notifications, and background alerts can be turned on."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "A kill switch stops every agent in one click."
       },
       "custody": {
         "value": "Card vault, agent holds a token",
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The card number stays in a vault. The agent receives a mock token."
       },
       "rails": {
@@ -54,7 +61,7 @@
         ],
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The proxy types the real card into the merchant page after the rules pass."
       },
       "cap_change": {
@@ -63,7 +70,7 @@
         "note": "The spending limits card links to the dashboard agent cards page. The overview does not give the agent a tool that edits those caps.",
         "source_url": "https://docs.agentvault.io/",
         "source_title": "What is Agent Vault",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -73,42 +80,49 @@
         "value": "Partial",
         "source_url": "https://docs.agentcard.com/commerce-sdk/guides/approving-a-purchase",
         "source_title": "Approving a purchase",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "max_charge is the most the card can be held for on an approval. App auto-approval states no spending limit."
       },
       "period_budget": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "App auto-approval states no end date. These pages do not state a daily, weekly, or monthly budget."
       },
       "allowlist": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "These pages do not state a merchant allowlist for app auto-approval."
       },
       "approval_threshold": {
         "value": "Yes",
         "source_url": "https://docs.agentcard.com/commerce-sdk/guides/approving-a-purchase",
         "source_title": "Approving a purchase",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The shopper approves each payment with a passkey. Auto-approval can skip the link when the processor fixes the amount."
+      },
+      "human_approves": {
+        "value": "Approval link and passkey",
+        "source_url": "https://docs.agentcard.com/commerce-sdk/guides/approving-a-purchase",
+        "source_title": "Approving a purchase",
+        "checked": "2026-11-30",
+        "note": "The agent sends an approval link. The shopper approves the payment on their phone with a passkey, such as Face ID or Touch ID on an iPhone."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://docs.agentcard.com/vault/app-auto-approval",
         "source_title": "Enable auto-approval",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The user turns app auto-approval off in the Vault. The permission status becomes revoked."
       },
       "custody": {
         "value": "Shopper card in Agentcard Vault",
         "source_url": "https://docs.agentcard.com/commerce-sdk/guides/approving-a-purchase",
         "source_title": "Approving a purchase",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The shopper saves a card in the Agentcard Vault, and Agentcard places the order with that card."
       },
       "rails": {
@@ -117,7 +131,7 @@
         ],
         "source_url": "https://docs.agentcard.com/commerce-sdk/guides/approving-a-purchase",
         "source_title": "Approving a purchase",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "Agentcard places the order with the shopper's saved card."
       },
       "cap_change": {
@@ -126,7 +140,7 @@
         "note": "The shopper approves the payment on their phone with a passkey. The page does not give the agent that passkey.",
         "source_url": "https://docs.agentcard.com/commerce-sdk/guides/approving-a-purchase",
         "source_title": "Approving a purchase",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -136,42 +150,49 @@
         "value": "Yes",
         "source_url": "https://www.agenticcommerce.dev/docs/reference/payments",
         "source_title": "ACP delegate payment",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "max_amount is the maximum charge for that one time allowance."
       },
       "period_budget": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The allowance reason is one_time and it has an expiry. A period budget is not stated."
       },
       "allowlist": {
         "value": "Partial",
         "source_url": "https://www.agenticcommerce.dev/docs/reference/payments",
         "source_title": "ACP delegate payment",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "merchant_id names the one merchant that may use the token."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "A risk signal can ask for manual review. A spend approval threshold is not stated."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://www.agenticcommerce.dev/docs/reference/payments",
+        "source_title": "ACP payments reference",
+        "checked": "2026-11-30",
+        "note": "A risk signal can ask for manual review. These pages do not state how a human approves a payment."
       },
       "revoke": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "expires_at ends the allowance. The page does not state a revoke call."
       },
       "custody": {
         "value": "Card vault token",
         "source_url": "https://www.agenticcommerce.dev/docs/reference/payments",
         "source_title": "ACP delegate payment",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The endpoint tokenizes a card and returns a vault token."
       },
       "rails": {
@@ -180,16 +201,16 @@
         ],
         "source_url": "https://www.agenticcommerce.dev/docs/reference/payments",
         "source_title": "ACP delegate payment",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The payment method type in this schema is card."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
-        "agent_reachable": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
+        "agent_reachable": "Not documented as of 2026-11-30",
         "note": "The ACP delegate payment page states max_amount on an allowance. It does not state a channel that raises that amount.",
         "source_url": "https://www.agenticcommerce.dev/docs/reference/payments",
         "source_title": "ACP delegate payment",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -199,42 +220,49 @@
         "value": "Yes",
         "source_url": "https://ap2-protocol.org/ap2/payment_mandate/",
         "source_title": "AP2 payment mandate",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Amount range sets a maximum the payment mandate amount must stay within."
       },
       "period_budget": {
         "value": "Partial",
         "source_url": "https://ap2-protocol.org/ap2/payment_mandate/",
         "source_title": "AP2 payment mandate",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Budget is a total cap used with recurrence, not a budget that resets each period."
       },
       "allowlist": {
         "value": "Yes",
         "source_url": "https://ap2-protocol.org/ap2/payment_mandate/",
         "source_title": "AP2 payment mandate",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Allowed Payee limits the payee to a set of merchants. A category list is not stated."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "A trusted surface renders the mandate to the user. A later approval threshold is not stated."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://ap2-protocol.org/ap2/payment_mandate/",
+        "source_title": "AP2 payment mandate",
+        "checked": "2026-11-30",
+        "note": "AP2 uses a user signed payment mandate. These pages do not state the approval method the user uses to sign it."
       },
       "revoke": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The payment mandate page does not define a revoke call. Expiry is a timestamp, not a revoke."
       },
       "custody": {
         "value": "User signed mandate",
         "source_url": "https://ap2-protocol.org/ap2/payment_mandate/",
         "source_title": "AP2 payment mandate",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The shopping agent creates the mandate content and a trusted surface renders it to the user."
       },
       "rails": {
@@ -244,16 +272,16 @@
         ],
         "source_url": "https://ap2-protocol.org/",
         "source_title": "AP2 protocol documentation",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The AP2 site says the first version supports card pull payments and links an x402 sample."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
-        "agent_reachable": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
+        "agent_reachable": "Not documented as of 2026-11-30",
         "note": "The payment mandate page says a trusted surface renders the mandate to the user. It does not name a channel that later raises the amount range.",
         "source_url": "https://ap2-protocol.org/ap2/payment_mandate/",
         "source_title": "AP2 payment mandate",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -263,42 +291,49 @@
         "value": "Yes",
         "source_url": "https://developers.circle.com/agent-stack/agent-wallets/wallet-operations/custom-policies",
         "source_title": "How-to: Set spending policies",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The page states a per transaction cap on USDC transfers, set with the CLI."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://developers.circle.com/agent-stack/agent-wallets/wallet-operations/custom-policies",
         "source_title": "How-to: Set spending policies",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The page states daily, weekly, and monthly caps on USDC transfers."
       },
       "allowlist": {
         "value": "Yes",
         "source_url": "https://developers.circle.com/agent-stack/agent-wallets/wallet-operations/custom-policies",
         "source_title": "How-to: Set spending policies",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The page states recipient allowlists and blocklists, and contract address lists."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "These pages do not state human approval of a payment above a threshold."
+      },
+      "human_approves": {
+        "value": "Emailed OTP",
+        "source_url": "https://developers.circle.com/agent-stack/agent-wallets/wallet-operations/custom-policies",
+        "source_title": "Circle Agent Wallets custom policies",
+        "checked": "2026-11-30",
+        "note": "Setting a policy triggers a second email OTP to confirm the change. These pages do not state a separate per payment approval method."
       },
       "revoke": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The spending policies and authenticate pages do not state a revoke call."
       },
       "custody": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The authenticate page does not state where wallet keys are held."
       },
       "rails": {
@@ -307,7 +342,7 @@
         ],
         "source_url": "https://developers.circle.com/agent-stack/agent-wallets/wallet-operations/custom-policies",
         "source_title": "How-to: Set spending policies",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The policies page says the wallet moves USDC."
       },
       "cap_change": {
@@ -316,71 +351,148 @@
         "note": "Circle sends an email one time password. Anyone who can read that inbox can change spending policies. The page says to enter the code yourself.",
         "source_url": "https://developers.circle.com/agent-stack/agent-wallets/wallet-operations/authenticate",
         "source_title": "How-to: Authenticate an agent wallet",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
       "product": "Coinbase Agentic Wallet",
       "listing_slug": "coinbase-agentic-wallet",
       "per_payment_cap": {
-        "value": "Yes",
-        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/cli/welcome",
-        "source_title": "Coinbase Agentic Wallet CLI documentation",
-        "checked": "2026-10-29",
-        "note": "The CLI welcome page states a configurable cap per transaction."
+        "value": "UNKNOWN",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet."
       },
       "period_budget": {
-        "value": "Yes",
-        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/cli/welcome",
-        "source_title": "Coinbase Agentic Wallet CLI documentation",
-        "checked": "2026-10-29",
-        "note": "The CLI welcome page states a configurable cap per session."
+        "value": "UNKNOWN",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet."
       },
       "allowlist": {
         "value": "UNKNOWN",
-        "source_url": null,
-        "source_title": null,
-        "checked": "2026-10-19",
-        "note": "Agentic Wallet docs checked do not state a payee or protocol allowlist."
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
-        "source_url": null,
-        "source_title": null,
-        "checked": "2026-10-19",
-        "note": "Docs say the agent cannot change the caps. They do not state human approval above a threshold."
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former CLI and Payments MCP doc URLs now redirect to Wallet MCP. The migrate page does not restate how the retired wallet collected payment approval."
       },
       "revoke": {
         "value": "UNKNOWN",
-        "source_url": null,
-        "source_title": null,
-        "checked": "2026-10-19",
-        "note": "Agentic Wallet docs checked do not describe revoking agent spend."
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet."
       },
       "custody": {
-        "value": "Keys in Coinbase infrastructure",
-        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/cli/welcome",
-        "source_title": "Coinbase Agentic Wallet CLI documentation",
-        "checked": "2026-10-29",
-        "note": "Security section says private keys stay in Coinbase infrastructure."
+        "value": "UNKNOWN",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet."
+      },
+      "rails": {
+        "values": [
+          "UNKNOWN"
+        ],
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet."
+      },
+      "cap_change": {
+        "value": "Not documented as of 2026-11-30",
+        "agent_reachable": "Not documented as of 2026-11-30",
+        "note": "The former docs redirect to Wallet MCP. The migration page does not restate this control for the retired wallet.",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30"
+      }
+    },
+    {
+      "product": "Coinbase Wallet MCP",
+      "listing_slug": "coinbase-wallet-mcp",
+      "per_payment_cap": {
+        "value": "Yes",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "You can set a maximum per order in USD. Coinbase refuses any order that would go over a limit."
+      },
+      "period_budget": {
+        "value": "Yes",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "You can set a maximum for all orders together in the last rolling 24 hours."
+      },
+      "allowlist": {
+        "value": "Partial",
+        "source_url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+        "source_title": "Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "When you connect an agent, you approve what it can do and which portfolios it can use. A payee allowlist is not stated."
+      },
+      "approval_threshold": {
+        "value": "Partial",
+        "source_url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+        "source_title": "Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "In approval mode every supported action waits for a signature. In eligible agent-wallet mode, eligible operations can proceed within the saved spending limit, and approval-mode operations still need approval."
+      },
+      "human_approves": {
+        "value": "Approval link",
+        "source_url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+        "source_title": "Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "In approval mode the agent prepares an action for the main wallet and the user reviews and signs through an approval link. Connection is approved in Coinbase Wallet."
+      },
+      "revoke": {
+        "value": "Yes",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The docs tell you to disconnect an agent to stop it. A spend limit of 0 pauses all agent orders."
+      },
+      "custody": {
+        "value": "Coinbase Wallet with an optional agent wallet",
+        "source_url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+        "source_title": "Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "Wallet MCP connects through Coinbase Wallet with OAuth. Eligible agent-wallet mode uses a dedicated wallet and an expiring signing grant, not unrestricted control of the main wallet."
       },
       "rails": {
         "values": [
           "x402",
           "onchain transfer"
         ],
-        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/cli/welcome",
-        "source_title": "Coinbase Agentic Wallet CLI documentation",
-        "checked": "2026-10-29",
-        "note": "The CLI lists sending stablecoins and paying x402 services."
+        "source_url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+        "source_title": "Wallet MCP",
+        "checked": "2026-11-30",
+        "note": "The docs name x402 payments and transfers on Base, Polygon, and Solana."
       },
       "cap_change": {
-        "value": "Not changeable by agent per docs",
+        "value": "Dashboard login",
         "agent_reachable": "No",
-        "note": "The MCP page says agents do not have access to sensitive actions and that you stay in control of spending limits.",
-        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/mcp/welcome",
-        "source_title": "Coinbase Agentic Wallet MCP documentation",
-        "checked": "2026-11-02"
+        "note": "Spend limits are set at coinbase.com/settings/agents. An agent can read its current limits with agent_controls_get, and the docs do not give the agent a tool that edits those limits.",
+        "source_url": "https://docs.cdp.coinbase.com/agentic-wallet/migrate-to-wallet-mcp",
+        "source_title": "Migrate to Wallet MCP",
+        "checked": "2026-11-30"
       }
     },
     {
@@ -390,42 +502,49 @@
         "value": "Yes",
         "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
         "source_title": "Introducing Hedera Agent Accounts",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The blog states a per transaction maximum written to a smart contract."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
         "source_title": "Introducing Hedera Agent Accounts",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The blog states a daily cap and a total spend limit."
       },
       "allowlist": {
         "value": "Yes",
         "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
         "source_title": "Introducing Hedera Agent Accounts",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The blog states an allowlist of recipients and merchants."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The blog says the agent can transact without approval of every action. It does not state approval above a threshold."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
+        "source_title": "Introducing Hedera Agent Accounts",
+        "checked": "2026-11-30",
+        "note": "The announcement says daily limits, per transaction caps, and an approved list of merchants and recipients are locked into a smart contract. It does not state how a human approves a payment."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
         "source_title": "Introducing Hedera Agent Accounts",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The blog says the owner can pause or revoke agent spending from the wallet."
       },
       "custody": {
         "value": "Non custodial, owner wallet",
         "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
         "source_title": "Introducing Hedera Agent Accounts",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The blog says the account is non custodial and keys never leave the owner wallet."
       },
       "rails": {
@@ -435,16 +554,16 @@
         ],
         "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
         "source_title": "Introducing Hedera Agent Accounts",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The blog says agents can pay in HBAR or USDC on Hedera, and that accounts can pay x402."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
-        "agent_reachable": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
+        "agent_reachable": "Not documented as of 2026-11-30",
         "note": "The Introducing Hedera Agent Accounts page did not load on 2026-11-02, so a cap change channel is not documented.",
         "source_url": "https://hedera.com/blog/introducing-hedera-agent-accounts/",
         "source_title": "Introducing Hedera Agent Accounts",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -454,42 +573,49 @@
         "value": "No",
         "source_url": "https://developers.ledger.com/docs/ai-tools/agent-intent",
         "source_title": "How to use Ledger Agent Intent",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The page says per payment limits are set in the payment tool, not in this product."
       },
       "period_budget": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The page describes an approved top up, not a daily, weekly, or session budget."
       },
       "allowlist": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The user can choose which accounts the agent sees. A payee allowlist is not stated."
       },
       "approval_threshold": {
         "value": "Partial",
         "source_url": "https://developers.ledger.com/docs/ai-tools/agent-intent",
         "source_title": "How to use Ledger Agent Intent",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Every intent needs signer approval. The page does not state a threshold where approval starts."
+      },
+      "human_approves": {
+        "value": "Hardware signer",
+        "source_url": "https://developers.ledger.com/docs/ai-tools/agent-intent",
+        "source_title": "Ledger Agent Intent",
+        "checked": "2026-11-30",
+        "note": "You review the transaction with Clear Signing and Transaction Check, then give final approval by physical confirmation on the Ledger signer."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://developers.ledger.com/docs/ai-tools/agent-intent",
         "source_title": "How to use Ledger Agent Intent",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Removing the agent in Ledger Agent Intent stops it from sending intents."
       },
       "custody": {
         "value": "User signer, agent has no wallet keys",
         "source_url": "https://developers.ledger.com/docs/ai-tools/agent-intent",
         "source_title": "How to use Ledger Agent Intent",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The agent uses a separate identity key. Wallet keys stay on the user signer."
       },
       "rails": {
@@ -498,7 +624,7 @@
         ],
         "source_url": "https://developers.ledger.com/docs/ai-tools/agent-intent",
         "source_title": "How to use Ledger Agent Intent",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "Launch intents are sends of ETH, SOL, and tokens, plus Ethereum swaps."
       },
       "cap_change": {
@@ -507,7 +633,7 @@
         "note": "Your Ledger signature gives the final approval. The page says the agent cannot refill its own wallet.",
         "source_url": "https://developers.ledger.com/docs/ai-tools/agent-intent",
         "source_title": "How to use Ledger Agent Intent",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -517,42 +643,49 @@
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The spend guide example is a daily token limit on a Tempo access key, not a per payment cap."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://mpp.dev/guides/managing-agent-spend",
         "source_title": "Managing agent spend",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Tempo access key example can spend up to 10 OUSD per day."
       },
       "allowlist": {
         "value": "Yes",
         "source_url": "https://mpp.dev/guides/managing-agent-spend",
         "source_title": "Managing agent spend",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "That example limits an OUSD transfer to one recipient address."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The guide shows a wallet authorizing the key up front. It does not state later approval above a threshold."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://mpp.dev/guides/managing-agent-spend",
+        "source_title": "Managing agent spend",
+        "checked": "2026-11-30",
+        "note": "The managing agent spend guide says to use the spend control mechanism of the rail you are paying with. It does not state an MPP-native human approval method."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://mpp.dev/guides/managing-agent-spend",
         "source_title": "Managing agent spend",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The guide says each key can have its own revocation path."
       },
       "custody": {
         "value": "Delegated access key or server key",
         "source_url": "https://mpp.dev/guides/managing-agent-spend",
         "source_title": "Managing agent spend",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The guide shows a Tempo access key, a local private key, and a Privy wallet."
       },
       "rails": {
@@ -563,7 +696,7 @@
         ],
         "source_url": "https://mpp.dev/",
         "source_title": "MPP protocol site",
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The MPP site lists Tempo stablecoins, Stripe cards, and Lightning Bitcoin."
       },
       "cap_change": {
@@ -572,7 +705,7 @@
         "note": "A wallet authorizes the Tempo access key, including its token spending limits. The guide does not give that authorization to the agent.",
         "source_url": "https://mpp.dev/guides/managing-agent-spend",
         "source_title": "Managing agent spend",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -582,42 +715,49 @@
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Guard Mode docs describe a rolling 24 hour outflow limit, not a separate per payment cap."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://docs.metamask.io/agent-wallet/reference/outflow-policy/",
         "source_title": "MetaMask Agent Wallet outflow policy",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Guard Mode caps the value that can leave the server wallet in a rolling 24 hour window."
       },
       "allowlist": {
         "value": "Yes",
         "source_url": "https://docs.metamask.io/agent-wallet/reference/trading-modes/",
         "source_title": "MetaMask Agent Wallet trading modes",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Guard Mode enforces network, address, and token recipient allowlists. Beast Mode does not."
       },
       "approval_threshold": {
         "value": "Yes",
         "source_url": "https://docs.metamask.io/agent-wallet/reference/trading-modes/",
         "source_title": "MetaMask Agent Wallet trading modes",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Guard Mode requires 2FA when a transaction would exceed the outflow limit."
+      },
+      "human_approves": {
+        "value": "Two factor approval",
+        "source_url": "https://docs.metamask.io/agent-wallet/reference/trading-modes/",
+        "source_title": "MetaMask Agent Wallet trading modes",
+        "checked": "2026-11-30",
+        "note": "Guard Mode asks for 2FA approval on anything outside the policy, and the job pauses until you approve or reject. For bring your own wallet, the CLI labels policy-based 2FA as coming soon."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://docs.metamask.io/llms-agent-wallet-full.txt",
         "source_title": "MetaMask Agent Wallet documentation",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The logout command signs out and revokes the CLI session."
       },
       "custody": {
         "value": "Self custody, server TEE or local seed",
         "source_url": "https://docs.metamask.io/llms-agent-wallet-full.txt",
         "source_title": "MetaMask Agent Wallet documentation",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Server wallet keys are held in a TEE. Bring your own wallet signs with a local seed."
       },
       "rails": {
@@ -627,7 +767,7 @@
         ],
         "source_url": "https://docs.metamask.io/llms-agent-wallet-full.txt",
         "source_title": "MetaMask Agent Wallet documentation",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Docs list x402 payments and transfers of native tokens and ERC-20s."
       },
       "cap_change": {
@@ -636,7 +776,7 @@
         "note": "A higher limit needs 2FA. The request is an email link or a MetaMask Mobile notification. The agent cannot proceed without that response.",
         "source_url": "https://docs.metamask.io/agent-wallet/reference/trading-modes/",
         "source_title": "MetaMask Agent Wallet trading modes",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -646,42 +786,49 @@
         "value": "No",
         "source_url": "https://nevermined.ai/docs/products/payments/mandates",
         "source_title": "Nevermined delegations",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Delegation docs say the spending limit is a lifetime total, not a per transaction cap."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://nevermined.ai/docs/solutions/card-delegation",
         "source_title": "Nevermined card delegation",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Card delegation sets a spending limit for a duration such as 24 hours or 7 days."
       },
       "allowlist": {
         "value": "Yes",
         "source_url": "https://nevermined.ai/docs/products/payments-facilitator/overview",
         "source_title": "Nevermined payments facilitator",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Facilitator docs name merchant allowlists in programmable x402 policy."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Device binding approves creation of a Visa delegation, not a later spend above a threshold."
+      },
+      "human_approves": {
+        "value": "Passkey or emailed OTP",
+        "source_url": "https://nevermined.ai/docs/solutions/card-delegation",
+        "source_title": "Nevermined card delegation",
+        "checked": "2026-11-30",
+        "note": "Visa VTS card delegation completes a passkey approval, or falls back to the email OTP that VTS sends."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://nevermined.ai/docs/products/payments/mandates",
         "source_title": "Nevermined delegations",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Deleting a delegation revokes it immediately."
       },
       "custody": {
         "value": "Card token or ERC-4337",
         "source_url": "https://nevermined.ai/docs/products/payments-facilitator/overview",
         "source_title": "Nevermined payments facilitator",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Docs name ERC-4337 smart accounts and a card delegation token."
       },
       "rails": {
@@ -692,7 +839,7 @@
         ],
         "source_url": "https://nevermined.ai/docs/products/payments-facilitator/overview",
         "source_title": "Nevermined payments facilitator",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The facilitator settles x402, MPP, and card delegation payments."
       },
       "cap_change": {
@@ -701,7 +848,7 @@
         "note": "A delegation update is a new API call. Visa creation also asks for a passkey or an email one time password.",
         "source_url": "https://nevermined.ai/docs/products/payments/mandates",
         "source_title": "Nevermined delegations",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -711,43 +858,50 @@
         "value": "Yes",
         "source_url": "https://agentconnect.polygon.technology/references/cli-reference.md",
         "source_title": "Polygon Agent CLI reference",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "x402-pay refuses a price above the max-usd flag. The default per call limit is $1."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://agentconnect.polygon.technology/references/cli-reference.md",
         "source_title": "Polygon Agent CLI reference",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Session login sets an allowance for 1 to 30 days. x402 payments default to $10 per rolling 24 hours."
       },
       "allowlist": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The current CLI reference says the V3 wallet has no per contract whitelists. Older Polygon docs still describe contract allowlists."
       },
       "approval_threshold": {
         "value": "Yes",
         "source_url": "https://agentconnect.polygon.technology/references/cli-reference.md",
         "source_title": "Polygon Agent CLI reference",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "A price over the default per call limit asks the user to confirm before it is paid."
+      },
+      "human_approves": {
+        "value": "Browser or chat code",
+        "source_url": "https://agentconnect.polygon.technology/references/cli-reference.md",
+        "source_title": "Polygon Agent CLI reference",
+        "checked": "2026-11-30",
+        "note": "Session mode is an allowance approved by signing in. The login command picks a browser or a chat code."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://agentconnect.polygon.technology/references/cli-reference.md",
         "source_title": "Polygon Agent CLI reference",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "In session mode, wallet logout revokes that install's access."
       },
       "custody": {
-        "value": "Embedded smart wallet",
-        "source_url": "https://www.npmjs.com/package/@polygonlabs/agent-cli",
-        "source_title": "Polygon Agent CLI package",
-        "checked": "2026-10-19",
-        "note": "The package README says private keys are not exposed to the agent context."
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-11-30",
+        "note": "The package page was unavailable. Custody details were not documented in the checked CLI reference."
       },
       "rails": {
         "values": [
@@ -756,16 +910,16 @@
         ],
         "source_url": "https://agentconnect.polygon.technology/references/cli-reference.md",
         "source_title": "Polygon Agent CLI reference",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The CLI reference documents x402 payments and native or token sends."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
         "agent_reachable": "No",
         "note": "Setting the session allowance starts a new sign-in, by browser or chat code. The page does not say the agent completes that sign-in.",
         "source_url": "https://agentconnect.polygon.technology/references/cli-reference.md",
         "source_title": "Polygon Agent CLI reference",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -773,62 +927,69 @@
       "listing_slug": "shop-mcp",
       "per_payment_cap": {
         "value": "Yes",
-        "source_url": "https://shop.dev/docs/approvals",
-        "source_title": "Approve a purchase outside Shopify",
-        "checked": "2026-10-29",
-        "note": "approval_limit is the most the issued card can be charged."
+        "source_url": "https://shop.dev/docs/spend-requests",
+        "source_title": "Shop spend requests",
+        "checked": "2026-11-30",
+        "note": "The spend request specifies a limit for the approved payment."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://help.shop.app/en/shop/shopping/personal-agents",
         "source_title": "Using Shop with AI agents and agentic platforms",
-        "checked": "2026-10-29",
+        "checked": "2026-11-30",
         "note": "Allow agent to pay for me can use a weekly, monthly, or total budget."
       },
       "allowlist": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-29",
+        "checked": "2026-11-30",
         "note": "The budget setting does not state a payee or merchant allowlist."
       },
       "approval_threshold": {
         "value": "Yes",
         "source_url": "https://help.shop.app/en/shop/shopping/personal-agents",
         "source_title": "Using Shop with AI agents and agentic platforms",
-        "checked": "2026-10-29",
+        "checked": "2026-11-30",
         "note": "By default the buyer approves every purchase. Allow agent to pay for me is optional."
+      },
+      "human_approves": {
+        "value": "Approval link",
+        "source_url": "https://shop.dev/docs/spend-requests",
+        "source_title": "Shop spend requests",
+        "checked": "2026-11-30",
+        "note": "The agent gives the shopper a continue_url, where the shopper reviews and approves in Shop."
       },
       "revoke": {
         "value": "Partial",
         "source_url": "https://help.shop.app/en/shop/shopping/personal-agents",
         "source_title": "Using Shop with AI agents and agentic platforms",
-        "checked": "2026-10-29",
+        "checked": "2026-11-30",
         "note": "The buyer can disconnect an agent in Connections and can revoke the budget permission."
       },
       "custody": {
         "value": "One time credential",
         "source_url": "https://shopify.dev/docs/agents/carts-and-checkout/shop-pay",
         "source_title": "Shop Pay",
-        "checked": "2026-10-29",
+        "checked": "2026-11-30",
         "note": "The buyer approves each purchase and the agent gets a one time credential, including outside Shopify."
       },
       "rails": {
         "values": [
           "cards"
         ],
-        "source_url": "https://shop.dev/docs/approvals",
-        "source_title": "Approve a purchase outside Shopify",
-        "checked": "2026-10-29",
+        "source_url": "https://shop.dev/docs/spend-requests",
+        "source_title": "Shop spend requests",
+        "checked": "2026-11-30",
         "note": "An approved spend request returns a card paid by the buyer's saved card."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
         "agent_reachable": "No",
         "note": "You set a weekly, monthly, or total budget in the Shop app. The page does not name that step as a passkey, signature, or API call.",
         "source_url": "https://help.shop.app/en/shop/shopping/personal-agents",
         "source_title": "Using Shop with AI agents and agentic platforms",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -838,42 +999,49 @@
         "value": "Yes",
         "source_url": "https://docs.skyfire.xyz/reference/tokenamount",
         "source_title": "Skyfire tokenAmount",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "tokenAmount is the maximum the seller can charge for that pay token."
       },
       "period_budget": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Token expiry is at most 24 hours. Docs do not state a daily, weekly, or session budget."
       },
       "allowlist": {
         "value": "Partial",
         "source_url": "https://docs.skyfire.xyz/docs/seller-services",
         "source_title": "How Skyfire seller services work",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "A token is created for one seller service. Docs do not state a standing payee allowlist."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Docs checked do not state human approval above a spend threshold."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://docs.skyfire.xyz/docs/payments-settlement",
+        "source_title": "Skyfire payments and settlement",
+        "checked": "2026-11-30",
+        "note": "The KYAPay and payments docs checked today do not state how a human approves a payment."
       },
       "revoke": {
         "value": "Partial",
         "source_url": "https://docs.skyfire.xyz/docs/payments-settlement",
         "source_title": "Skyfire payments and settlement",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Deactivation stops new tokens. Issued pay tokens stay chargeable until they expire."
       },
       "custody": {
         "value": "Buyer agent wallet",
         "source_url": "https://docs.skyfire.xyz/reference/tokenamount",
         "source_title": "Skyfire tokenAmount",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "tokenAmount cannot exceed the balance in the buyer agent wallet."
       },
       "rails": {
@@ -882,16 +1050,16 @@
         ],
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Docs describe KYAPay token charges and do not name a rail from this column."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
-        "agent_reachable": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
+        "agent_reachable": "Not documented as of 2026-11-30",
         "note": "The tokenAmount page states the maximum a seller can charge for that token. It does not state a channel that raises a standing cap.",
         "source_url": "https://docs.skyfire.xyz/reference/tokenamount",
         "source_title": "Skyfire tokenAmount",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -901,42 +1069,49 @@
         "value": "Yes",
         "source_url": "https://github.com/stripe/link-cli/blob/main/README.md",
         "source_title": "stripe/link-cli README",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The README caps one spend request at $500, written as 50,000 cents."
       },
       "period_budget": {
         "value": "Yes",
         "source_url": "https://github.com/stripe/link-cli/blob/main/README.md",
         "source_title": "stripe/link-cli README",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The README lists a daily spend limit of $500 and a 30 day limit of $20,000."
       },
       "allowlist": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "An approval policy can list payment method IDs. It does not state a payee or protocol allowlist."
       },
       "approval_threshold": {
         "value": "Yes",
         "source_url": "https://support.link.com/questions/set-up-a-balance-for-agent-wallet-purchases",
         "source_title": "Set up a balance for agent wallet purchases",
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "The user sets a per purchase limit. The agent can skip approval at or under it. Purchases above it still need approval. A limit of $0 prevents skipping."
+      },
+      "human_approves": {
+        "value": "Push notification",
+        "source_url": "https://github.com/stripe/link-cli/blob/main/README.md",
+        "source_title": "link-cli README",
+        "checked": "2026-11-30",
+        "note": "The request-approval flag triggers a push notification to the user for approval. The README says requests can be approved in the Link app."
       },
       "revoke": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The README can cancel one spend request. It does not state a revoke of agent spending authority."
       },
       "custody": {
         "value": "Link payment credential",
         "source_url": "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/use-link-wallet-pay-online",
         "source_title": "Enable agents to spend",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Link returns a one time credential and does not expose the customer card or bank number."
       },
       "rails": {
@@ -946,16 +1121,16 @@
         ],
         "source_url": "https://github.com/stripe/link-cli/blob/main/README.md",
         "source_title": "stripe/link-cli README",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The README documents card spend requests and Machine Payments Protocol charges."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
         "agent_reachable": "No",
         "note": "Ask your agent to update the limit. The agent provides a link to a page where you change the amount.",
         "source_url": "https://support.link.com/questions/set-up-a-balance-for-agent-wallet-purchases",
         "source_title": "Set up a balance for agent wallet purchases",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -965,42 +1140,49 @@
         "value": "Yes",
         "source_url": "https://www.sui.io/agentpayments",
         "source_title": "Sui Agent Payments",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "A grant includes a per payment cap enforced onchain at settlement."
       },
       "period_budget": {
         "value": "Partial",
         "source_url": "https://www.sui.io/agentpayments",
         "source_title": "Sui Agent Payments",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "A grant sets a total budget and an expiry, not a stated daily, weekly, or session budget."
       },
       "allowlist": {
         "value": "Yes",
         "source_url": "https://www.sui.io/agentpayments",
         "source_title": "Sui Agent Payments",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "A grant names the services the agent can buy. A request outside it does not settle."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Docs say an agent can buy without a human approving each call, and do not state approval above a threshold."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://www.sui.io/agentpayments",
+        "source_title": "Sui Agentic Payments",
+        "checked": "2026-11-30",
+        "note": "The Sui agent payments page checked today does not state how a human approves a payment."
       },
       "revoke": {
         "value": "Yes",
         "source_url": "https://www.sui.io/agentpayments",
         "source_title": "Sui Agent Payments",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "Docs say the owner can revoke a grant at any time."
       },
       "custody": {
         "value": "Owner pool, delegated key",
         "source_url": "https://www.sui.io/agentpayments",
         "source_title": "Sui Agent Payments",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The owner keeps the wallet. MCP can custody the delegate key, or the owner can bring one."
       },
       "rails": {
@@ -1011,16 +1193,16 @@
         ],
         "source_url": "https://www.sui.io/agentpayments",
         "source_title": "Sui Agent Payments",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The page says the gateway implements MPP and x402 and settles USDC on Sui."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
         "agent_reachable": "No",
         "note": "The page says the owner sets the grant onchain, including the budget and per payment cap. It does not name the tool that changes the grant.",
         "source_url": "https://www.sui.io/agentpayments",
         "source_title": "Sui Agent Payments",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -1028,62 +1210,69 @@
       "listing_slug": "tempo-wallet",
       "per_payment_cap": {
         "value": "Yes",
-        "source_url": "https://tempo.xyz/developers/docs/guide/machine-payments/agent",
+        "source_url": "https://tempo.com/developers/docs/guide/machine-payments/agent",
         "source_title": "Tempo guide to paying with the CLI",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The max-spend flag caps payment spending for one command."
       },
       "period_budget": {
         "value": "Yes",
-        "source_url": "https://accounts.tempo.xyz/docs/rpc/wallet_authorizeAccessKey",
-        "source_title": "Tempo wallet_authorizeAccessKey",
-        "checked": "2026-10-19",
-        "note": "A key limit can set a token cap and an optional period in seconds, plus an expiry."
+        "source_url": "https://developers.tempo.xyz/docs/resources/guides/set-an-agent-spending-limit",
+        "source_title": "Set an agent spending limit",
+        "checked": "2026-11-30",
+        "note": "An access key can have a per period limit, such as $20 per day, and an expiry."
       },
       "allowlist": {
         "value": "Yes",
-        "source_url": "https://accounts.tempo.xyz/docs/guides/spend-permissions",
-        "source_title": "Tempo spend permissions",
-        "checked": "2026-10-19",
-        "note": "Scopes name which calls a key may make, and a scope can list allowed recipients."
+        "source_url": "https://accounts.tempo.com/docs/guides/access-keys/authorize-access-keys",
+        "source_title": "Authorize access keys",
+        "checked": "2026-11-30",
+        "note": "Scopes name which calls an access key may make and can restrict recipients."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The user approves the key limits up front. Docs do not state a later approval above a threshold."
+      },
+      "human_approves": {
+        "value": "Approval page",
+        "source_url": "https://developers.tempo.xyz/docs/resources/guides/set-an-agent-spending-limit",
+        "source_title": "Set an agent spending limit",
+        "checked": "2026-11-30",
+        "note": "When an app or agent asks to pay from a Tempo Wallet, the user reviews the Authorize App screen and selects Approve. An app can later ask for a higher limit on an Update spend limit screen."
       },
       "revoke": {
         "value": "Yes",
-        "source_url": "https://accounts.tempo.xyz/docs/guides/spend-permissions",
-        "source_title": "Tempo spend permissions",
-        "checked": "2026-10-19",
-        "note": "The guide says the user can revoke an access key."
+        "source_url": "https://developers.tempo.xyz/docs/resources/guides/set-an-agent-spending-limit",
+        "source_title": "Set an agent spending limit",
+        "checked": "2026-11-30",
+        "note": "The user can revoke an access key from the Tempo Wallet apps page."
       },
       "custody": {
         "value": "User account, access key",
-        "source_url": "https://accounts.tempo.xyz/docs/guides/spend-permissions",
-        "source_title": "Tempo spend permissions",
-        "checked": "2026-10-19",
+        "source_url": "https://accounts.tempo.com/docs/guides/access-keys/authorize-access-keys",
+        "source_title": "Authorize access keys",
+        "checked": "2026-11-30",
         "note": "A connected Tempo account approves a scoped access key for later payments."
       },
       "rails": {
         "values": [
           "MPP"
         ],
-        "source_url": "https://tempo.xyz/developers/docs/guide/machine-payments/agent",
+        "source_url": "https://tempo.com/developers/docs/guide/machine-payments/agent",
         "source_title": "Tempo guide to paying with the CLI",
-        "checked": "2026-10-19",
+        "checked": "2026-11-30",
         "note": "The pay with the CLI guide documents MPP payments for agents."
       },
       "cap_change": {
         "value": "Wallet or owner signature",
         "agent_reachable": "No",
-        "note": "The user approves the key limits up front: token, amount, call targets, recipients, and expiry.",
-        "source_url": "https://accounts.tempo.xyz/docs/guides/spend-permissions",
-        "source_title": "Tempo spend permissions",
-        "checked": "2026-11-02"
+        "note": "An app can ask for a higher limit later, and the user approves or rejects it on an Update spend limit screen. To revoke a key, the user signs in to Tempo Wallet with a passkey and opens wallet.tempo.xyz/apps.",
+        "source_url": "https://developers.tempo.xyz/docs/resources/guides/set-an-agent-spending-limit",
+        "source_title": "Set an agent spending limit",
+        "checked": "2026-11-30"
       }
     },
     {
@@ -1091,44 +1280,51 @@
       "listing_slug": "visa-intelligent-commerce",
       "per_payment_cap": {
         "value": "Yes",
-        "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce",
-        "source_title": "Visa Intelligent Commerce getting started",
-        "checked": "2026-11-02",
-        "note": "A mandate includes declineThreshold as a consumer defined spend parameter."
+        "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce/workflows",
+        "source_title": "Visa Intelligent Commerce workflows",
+        "checked": "2026-11-30",
+        "note": "The consumer provides a purchase instruction that can include a price ceiling. The agent can request credentials only within those instruction parameters."
       },
       "period_budget": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-11-02",
-        "note": "effectiveUntilTime is a mandate end time. These pages do not state a daily, weekly, or monthly budget."
+        "checked": "2026-11-30",
+        "note": "The instruction can include a validity window. These pages do not state a daily, weekly, or monthly budget."
       },
       "allowlist": {
-        "value": "UNKNOWN",
-        "source_url": null,
-        "source_title": null,
-        "checked": "2026-11-02",
-        "note": "These pages do not state a merchant allowlist. A purchase instruction can name a merchant."
+        "value": "Partial",
+        "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce/workflows",
+        "source_title": "Visa Intelligent Commerce workflows",
+        "checked": "2026-11-30",
+        "note": "The purchase instruction can name a merchant. A general merchant allowlist is not stated."
       },
       "approval_threshold": {
         "value": "Yes",
-        "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce",
-        "source_title": "Visa Intelligent Commerce getting started",
-        "checked": "2026-11-02",
-        "note": "The consumer authenticates the instruction, for example with a Visa Payment Passkey, before a credential is returned."
+        "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce/workflows",
+        "source_title": "Visa Intelligent Commerce workflows",
+        "checked": "2026-11-30",
+        "note": "The consumer authenticates the instruction, including through Visa Payment Passkey or other issuer-approved methods."
+      },
+      "human_approves": {
+        "value": "Passkey or device approval",
+        "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce/workflows",
+        "source_title": "Visa Intelligent Commerce workflows",
+        "checked": "2026-11-30",
+        "note": "The consumer authenticates the instruction, including through Visa Payment Passkey or other issuer-approved methods."
       },
       "revoke": {
         "value": "Partial",
         "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce/workflows",
         "source_title": "Visa Intelligent Commerce workflows",
-        "checked": "2026-11-02",
-        "note": "PUT cancel sets an active instruction to CANCELLED. Credentials already issued stay valid at the merchant."
+        "checked": "2026-11-30",
+        "note": "PUT /vacp/v2/instructions/{instructionId}/cancel sets the instruction to CANCELLED. Already issued credentials remain valid for the merchant."
       },
       "custody": {
         "value": "Tokenized Visa credential",
         "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce",
         "source_title": "Visa Intelligent Commerce getting started",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "The agent receives a network token and a one time cryptogram. Enrollment says not to store the raw PAN."
       },
       "rails": {
@@ -1137,16 +1333,16 @@
         ],
         "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce",
         "source_title": "Visa Intelligent Commerce getting started",
-        "checked": "2026-11-02",
+        "checked": "2026-11-30",
         "note": "Eligible cards are tokenizable credit, debit, and prepaid cards."
       },
       "cap_change": {
         "value": "Passkey or device approval",
         "agent_reachable": "No",
-        "note": "The consumer authenticates the instruction, including with a Visa Payment Passkey.",
+        "note": "To change a previously created instruction, the docs say to cancel it and create a replacement. The consumer authenticates the instruction, including through Visa Payment Passkey or other issuer-approved methods.",
         "source_url": "https://developer.visa.com/docs/visa-intelligent-commerce/workflows",
         "source_title": "Visa Intelligent Commerce workflows",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -1156,42 +1352,49 @@
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state this control."
       },
       "period_budget": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state this control."
       },
       "allowlist": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state this control."
       },
       "approval_threshold": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state this control."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://developer.visa.com/docs/trusted-agent-protocol",
+        "source_title": "Visa Trusted Agent Protocol",
+        "checked": "2026-11-30",
+        "note": "The Trusted Agent Protocol docs checked today do not state how a human approves a payment."
       },
       "revoke": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state this control."
       },
       "custody": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state this control."
       },
       "rails": {
@@ -1200,16 +1403,16 @@
         ],
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-20",
+        "checked": "2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state this control."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
-        "agent_reachable": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
+        "agent_reachable": "Not documented as of 2026-11-30",
         "note": "The Visa getting started page describes agent signatures and does not state a channel that raises a spending cap.",
         "source_url": "https://developer.visa.com/docs/trusted-agent-protocol",
         "source_title": "Visa Trusted Agent Protocol getting started",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     },
     {
@@ -1219,42 +1422,49 @@
         "value": "Partial",
         "source_url": "https://lightning.engineering/posts/2026-10-23-wavelength-mainnet-launch/",
         "source_title": "Lightning Labs: Wavelength on mainnet, 23 October 2026",
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "Mainnet account cap is 300,000 sats and each VTXO cap is 50,000 sats. A per payment cap is not stated."
       },
       "period_budget": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "The 23 October 2026 post does not state a daily, weekly, or session budget."
       },
       "allowlist": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "A receive only macaroon is documented. A payee allowlist for a sending credential is not."
       },
       "approval_threshold": {
         "value": "No",
         "source_url": "https://lightning.engineering/posts/2026-10-23-wavelength-mainnet-launch/",
         "source_title": "Lightning Labs: Wavelength on mainnet, 23 October 2026",
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "The 23 October 2026 post says an agent pays with no human approving each transaction."
+      },
+      "human_approves": {
+        "value": "Not documented as of 2026-11-30",
+        "source_url": "https://lightning.engineering/posts/2026-10-23-wavelength-mainnet-launch/",
+        "source_title": "Wavelength mainnet launch",
+        "checked": "2026-11-30",
+        "note": "The Wavelength docs mention passkey setup for the wallet. They do not state a human approval method for a payment. The existing approval threshold cell is No."
       },
       "revoke": {
         "value": "UNKNOWN",
         "source_url": null,
         "source_title": null,
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "The bakemacaroon page sets a client side expiry. It does not document revoking a baked macaroon."
       },
       "custody": {
         "value": "Self-custodial client",
         "source_url": "https://wavelength.lightning.engineering/introduction/the-wavelength-system/",
         "source_title": "The Wavelength system",
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "The client holds the keys. Exit moves funds on chain without anyone's permission."
       },
       "rails": {
@@ -1263,16 +1473,16 @@
         ],
         "source_url": "https://lightning.engineering/posts/2026-10-23-wavelength-mainnet-launch/",
         "source_title": "Lightning Labs: Wavelength on mainnet, 23 October 2026",
-        "checked": "2026-10-30",
+        "checked": "2026-11-30",
         "note": "The 23 October 2026 post says bitcoin over Lightning. Stablecoins are coming soon, not live."
       },
       "cap_change": {
-        "value": "Not documented as of 2026-11-02",
-        "agent_reachable": "Not documented as of 2026-11-02",
+        "value": "Not documented as of 2026-11-30",
+        "agent_reachable": "Not documented as of 2026-11-30",
         "note": "The 23 October 2026 post states a mainnet account cap of 300,000 sats. It does not state a channel that raises that cap.",
         "source_url": "https://lightning.engineering/posts/2026-10-23-wavelength-mainnet-launch/",
         "source_title": "Lightning Labs: Wavelength on mainnet, 23 October 2026",
-        "checked": "2026-11-02"
+        "checked": "2026-11-30"
       }
     }
   ]

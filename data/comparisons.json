@@ -34,5 +34,6 @@
   { "a": "crossmint-agent-checkout", "b": "zinc", "added": "2026-11-19" },
   { "a": "agentic-mobile-protocol", "b": "ap2", "added": "2026-11-20" },
   { "a": "t54-xrpl-x402-facilitator", "b": "tempo-x402-facilitator", "added": "2026-11-24" },
-  { "a": "auth0-auth-for-personal-agents", "b": "descope-envoy", "added": "2026-11-25" }
+  { "a": "auth0-auth-for-personal-agents", "b": "descope-envoy", "added": "2026-11-25" },
+  { "a": "incode-know-your-agent", "b": "shufti-know-your-agent", "added": "2026-11-30" }
 ]
