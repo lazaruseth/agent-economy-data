@@ -540,5 +540,47 @@
     "measured": "UNKNOWN",
     "notes": [],
     "checked": "2026-11-25"
+  },
+  {
+    "slug": "adyen-agentic",
+    "claimed": "UNKNOWN",
+    "measured": "UNKNOWN",
+    "notes": [],
+    "checked": "2026-11-25"
+  },
+  {
+    "slug": "altana",
+    "claimed": "UNKNOWN",
+    "measured": "UNKNOWN",
+    "notes": [],
+    "checked": "2026-11-25"
+  },
+  {
+    "slug": "cashfree-wallet",
+    "claimed": "UNKNOWN",
+    "measured": "UNKNOWN",
+    "notes": [],
+    "checked": "2026-11-26"
+  },
+  {
+    "slug": "goplausible-x402-facilitator",
+    "claimed": "UNKNOWN",
+    "measured": "UNKNOWN",
+    "notes": [],
+    "checked": "2026-11-27"
+  },
+  {
+    "slug": "built-on-stellar-x402-facilitator",
+    "claimed": "UNKNOWN",
+    "measured": "UNKNOWN",
+    "notes": [],
+    "checked": "2026-11-27"
+  },
+  {
+    "slug": "bank-of-ai-x402-facilitator",
+    "claimed": "UNKNOWN",
+    "measured": "UNKNOWN",
+    "notes": [],
+    "checked": "2026-11-30"
   }
 ]
