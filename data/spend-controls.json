@@ -1,7 +1,7 @@
 {
   "title": "Agent spend controls compared",
   "added": "2026-10-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-11",
   "rows": [
     {
       "product": "Agent Vault",
@@ -285,6 +285,76 @@
       }
     },
     {
+      "product": "ChatGPT Dots with ChatGPT Wallet",
+      "listing_slug": "chatgpt-wallet",
+      "per_payment_cap": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "The help article states no cap amount. You review the total and approve each purchase."
+      },
+      "period_budget": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "The help article states no period budget."
+      },
+      "allowlist": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "The help article states no payee or merchant allowlist."
+      },
+      "approval_threshold": {
+        "value": "Yes",
+        "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "source_title": "Making purchases with ChatGPT Wallet",
+        "checked": "2026-12-11",
+        "note": "Each purchase request is reviewed and approved before checkout. The article states no amount threshold."
+      },
+      "human_approves": {
+        "value": "Biometric on a supported device",
+        "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "source_title": "Making purchases with ChatGPT Wallet",
+        "checked": "2026-12-11",
+        "note": "Approve with Face ID, Touch ID or similar on a supported device. If your device cannot approve, continue by link or QR code on a supported device signed in to the same account."
+      },
+      "revoke": {
+        "value": "Partial",
+        "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "source_title": "Making purchases with ChatGPT Wallet",
+        "checked": "2026-12-11",
+        "note": "Removing a saved card stops new Wallet payments with it. OpenAI Support can freeze your Wallet. A self serve disconnect of the dot is not stated."
+      },
+      "custody": {
+        "value": "Card saved in Wallet, payment token per use",
+        "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "source_title": "Making purchases with ChatGPT Wallet",
+        "checked": "2026-12-11",
+        "note": "Wallet stores the card. A payment token, a virtual card number linked to the selected card, completes checkout without sharing the real card details."
+      },
+      "rails": {
+        "values": [
+          "cards"
+        ],
+        "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "source_title": "Making purchases with ChatGPT Wallet",
+        "checked": "2026-12-11",
+        "note": "Checkout uses a virtual card number linked to your selected card. If you agree to merchant recurring terms, the merchant may charge again under that plan."
+      },
+      "cap_change": {
+        "value": "Not documented as of 2026-12-11",
+        "agent_reachable": "Not documented as of 2026-12-11",
+        "note": "No standing cap is stated, so no channel to raise one. Each purchase is approved or declined by the user.",
+        "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "source_title": "Making purchases with ChatGPT Wallet",
+        "checked": "2026-12-11"
+      }
+    },
+    {
       "product": "Circle Agent Wallets",
       "listing_slug": "circle-agent-wallets",
       "per_payment_cap": {
@@ -352,6 +422,76 @@
         "source_url": "https://developers.circle.com/agent-stack/agent-wallets/wallet-operations/authenticate",
         "source_title": "How-to: Authenticate an agent wallet",
         "checked": "2026-11-30"
+      }
+    },
+    {
+      "product": "Claude Duet",
+      "listing_slug": null,
+      "per_payment_cap": {
+        "value": "Partial",
+        "source_url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "source_title": "How to use Link by Stripe with Claude Duet",
+        "checked": "2026-12-11",
+        "note": "No standing cap is stated. Each purchase uses a one time card limited to the amount you approve."
+      },
+      "period_budget": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "The help page states no period budget."
+      },
+      "allowlist": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "The help page states no payee or merchant allowlist. It says some sites can block Claude Duet from paying."
+      },
+      "approval_threshold": {
+        "value": "Yes",
+        "source_url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "source_title": "How to use Link by Stripe with Claude Duet",
+        "checked": "2026-12-11",
+        "note": "Claude Duet is designed to ask before each purchase and cannot pay until you approve the amount in the Link app. No amount threshold is stated."
+      },
+      "human_approves": {
+        "value": "Link app or website",
+        "source_url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "source_title": "How to use Link by Stripe with Claude Duet",
+        "checked": "2026-12-11",
+        "note": "You approve the Spend Request in the Link mobile app or at app.link.com."
+      },
+      "revoke": {
+        "value": "Yes",
+        "source_url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "source_title": "How to use Link by Stripe with Claude Duet",
+        "checked": "2026-12-11",
+        "note": "Select Disconnect on Link in Claude Duet. The page also says to deny pending approval requests if you do not recognize a purchase."
+      },
+      "custody": {
+        "value": "Link wallet, one time card per purchase",
+        "source_url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "source_title": "How to use Link by Stripe with Claude Duet",
+        "checked": "2026-12-11",
+        "note": "Claude Duet sees the last four digits of saved payment methods and your billing address, not full card or bank account numbers."
+      },
+      "rails": {
+        "values": [
+          "cards"
+        ],
+        "source_url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "source_title": "How to use Link by Stripe with Claude Duet",
+        "checked": "2026-12-11",
+        "note": "Each purchase uses a one time card. The page says Claude Duet cannot make recurring payments with Link."
+      },
+      "cap_change": {
+        "value": "Not documented as of 2026-12-11",
+        "agent_reachable": "Not documented as of 2026-12-11",
+        "note": "No standing cap is stated. The amount is approved for each purchase in the Link app.",
+        "source_url": "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+        "source_title": "How to use Link by Stripe with Claude Duet",
+        "checked": "2026-12-11"
       }
     },
     {
@@ -706,6 +846,76 @@
         "source_url": "https://mpp.dev/guides/managing-agent-spend",
         "source_title": "Managing agent spend",
         "checked": "2026-11-30"
+      }
+    },
+    {
+      "product": "Meta Muse",
+      "listing_slug": null,
+      "per_payment_cap": {
+        "value": "Partial",
+        "source_url": "https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link",
+        "source_title": "Stripe helps Muse, Meta's new personal AI agent, shop across the internet with Link (Stripe, 2026-09-08)",
+        "checked": "2026-12-11",
+        "note": "No standing cap is stated. For businesses that do not accept Link, Link issues a single use virtual card scoped to the approved purchase."
+      },
+      "period_budget": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "The Meta help page and Stripe announcement state no period budget."
+      },
+      "allowlist": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "Neither source states a payee or merchant allowlist."
+      },
+      "approval_threshold": {
+        "value": "Yes",
+        "source_url": "https://www.meta.com/help/superintelligence/1436362127544482/",
+        "source_title": "How Muse works with payments (Meta Help Center)",
+        "checked": "2026-12-11",
+        "note": "Muse always asks for your approval before completing a purchase. No amount threshold is stated."
+      },
+      "human_approves": {
+        "value": "In chat",
+        "source_url": "https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link",
+        "source_title": "Stripe helps Muse, Meta's new personal AI agent, shop across the internet with Link (Stripe, 2026-09-08)",
+        "checked": "2026-12-11",
+        "note": "Stripe states that for every purchase the consumer approves the transaction total directly in the chat interface."
+      },
+      "revoke": {
+        "value": "UNKNOWN",
+        "source_url": null,
+        "source_title": null,
+        "checked": "2026-12-11",
+        "note": "Neither source states how to disconnect Link or stop Muse from buying."
+      },
+      "custody": {
+        "value": "Link one time card, or saved login and card",
+        "source_url": "https://www.meta.com/help/superintelligence/1436362127544482/",
+        "source_title": "How Muse works with payments (Meta Help Center)",
+        "checked": "2026-12-11",
+        "note": "Link issues a one time card number per purchase. Muse can also log in with credentials in the Secure Credential Store and pay with a saved credit card."
+      },
+      "rails": {
+        "values": [
+          "cards"
+        ],
+        "source_url": "https://www.meta.com/help/superintelligence/1436362127544482/",
+        "source_title": "How Muse works with payments (Meta Help Center)",
+        "checked": "2026-12-11",
+        "note": "Link one time cards or a saved credit card. Recurring payments are not documented as of 2026-12-11."
+      },
+      "cap_change": {
+        "value": "Not documented as of 2026-12-11",
+        "agent_reachable": "Not documented as of 2026-12-11",
+        "note": "No standing cap is stated. The purchase total is approved in chat for each purchase.",
+        "source_url": "https://www.meta.com/help/superintelligence/1436362127544482/",
+        "source_title": "How Muse works with payments (Meta Help Center)",
+        "checked": "2026-12-11"
       }
     },
     {

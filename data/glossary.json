@@ -83,7 +83,7 @@
       "title": "Overview of agent identities in Microsoft Entra",
       "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-identities"
     },
-    "listings": ["entra-agent-id", "erc-8004", "anp", "skyfire", "agntcy", "visa-trusted-agent-protocol", "x401", "servicenow-ai-passport", "ibm-agent-identity", "descope-envoy", "agentic-identity-broker", "agent-name-service", "openid-aauth", "mas-know-your-agent"],
+    "listings": ["entra-agent-id", "erc-8004", "anp", "skyfire", "agntcy", "visa-trusted-agent-protocol", "x401", "servicenow-ai-passport", "ibm-agent-identity", "descope-envoy", "agentic-identity-broker", "agent-name-service", "openid-aauth", "mas-know-your-agent", "hush-aidp", "aws-iam-agent-workload-identity", "salesforce-agent-identity"],
     "related": ["agent-id", "agntcy", "did", "erc-8004", "know-your-agent", "kyapay", "token-exchange", "web-bot-auth"],
     "last_verified": "2026-11-16",
     "updates": [
@@ -106,6 +106,10 @@
       {
         "date": "2026-11-16",
         "detail": "Added Agent Name Service to the listings for this term."
+      },
+      {
+        "date": "2026-12-02",
+        "detail": "Added Hush AIdP to the listings for this term."
       }
     ]
   },
@@ -210,7 +214,7 @@
       "title": "Crossmint Agent Checkouts",
       "url": "https://docs.crossmint.com/agents/checkouts"
     },
-    "listings": ["agentcard-opencommerce", "crossmint-agent-checkout", "shop-mcp", "kernel-agent-payments", "chatgpt-wallet", "zinc", "paypal-agentic-virtual-card", "adyen-agentic"],
+    "listings": ["agentcard-opencommerce", "crossmint-agent-checkout", "shop-mcp", "kernel-agent-payments", "chatgpt-wallet", "zinc", "paypal-agentic-virtual-card", "adyen-agentic", "aeon-agentic-checkout"],
     "related": ["agent-wallet", "ucp", "spend-request", "idempotency-key"],
     "last_verified": "2026-11-16",
     "updates": [
@@ -410,7 +414,7 @@
       "title": "RFC 9110, status 402 Payment Required",
       "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.3"
     },
-    "listings": ["x402", "l402", "mpp", "nevermined", "tempo-wallet", "metamask-agent-wallet", "polygon-agent-cli", "sui-agentic-payments", "stripe-link-cli", "mastercard-agent-pay", "px402", "payai-x402-facilitator", "kite-agent-passport", "wavelength", "fireblocks-agentic-payments", "cloudflare-monetization-gateway", "coinbase-x402-facilitator", "circle-managed-agentic-payments", "402sentinel", "attest", "counterpartycheck", "factline-x402-pay-guard", "lumiere-paycheck", "preflight402", "coinbase-wallet-mcp", "coinstancy-agentic-bank", "orthogonal"],
+    "listings": ["x402", "l402", "mpp", "nevermined", "tempo-wallet", "metamask-agent-wallet", "polygon-agent-cli", "sui-agentic-payments", "stripe-link-cli", "mastercard-agent-pay", "px402", "payai-x402-facilitator", "kite-agent-passport", "wavelength", "fireblocks-agentic-payments", "cloudflare-monetization-gateway", "coinbase-x402-facilitator", "circle-managed-agentic-payments", "402sentinel", "attest", "counterpartycheck", "factline-x402-pay-guard", "lumiere-paycheck", "preflight402", "coinbase-wallet-mcp", "coinstancy-agentic-bank", "orthogonal", "okx-agent-payments-protocol", "verona-verusd"],
     "related": ["l402", "machine-payments-protocol", "x402"],
     "last_verified": "2026-11-18",
     "updates": [
@@ -429,6 +433,14 @@
       {
         "date": "2026-11-18",
         "detail": "Added Orthogonal, which returns HTTP 402 for x402 and MPP calls, to the listings for this term."
+      },
+      {
+        "date": "2026-12-02",
+        "detail": "Added OKX Agent Payments Protocol (APP) to the listings for this term."
+      },
+      {
+        "date": "2026-12-02",
+        "detail": "Added Verona verUSD to the listings for this term."
       }
     ]
   },
@@ -441,7 +453,7 @@
       "title": "LangGraph overview",
       "url": "https://docs.langchain.com/oss/python/langgraph/overview"
     },
-    "listings": ["langgraph", "openai-agents-sdk", "microsoft-agent-framework", "mastra", "ledger-agent-intent", "agent-vault", "walmart-agent-gateway", "mercury-mcp", "1password-for-agents", "shop-mcp", "agentcard-opencommerce", "rain-agent-vaults", "coinbase-wallet-mcp", "kernel-agent-payments", "chatgpt-wallet", "coinstancy-agentic-bank", "hypr-agentpass", "incode-know-your-agent", "lightspark-agent-accounts"],
+    "listings": ["langgraph", "openai-agents-sdk", "microsoft-agent-framework", "mastra", "ledger-agent-intent", "agent-vault", "walmart-agent-gateway", "mercury-mcp", "1password-for-agents", "shop-mcp", "agentcard-opencommerce", "rain-agent-vaults", "coinbase-wallet-mcp", "kernel-agent-payments", "chatgpt-wallet", "coinstancy-agentic-bank", "hypr-agentpass", "incode-know-your-agent", "lightspark-agent-accounts", "agentpay402-mcp", "lianlian-xworker", "paymove-agentic-commerce"],
     "related": ["guardrail", "multi-agent", "tool-call", "spend-request", "approval-channel", "agent-trade-limit"],
     "last_verified": "2026-11-18",
     "updates": [
@@ -472,6 +484,14 @@
       {
         "date": "2026-11-18",
         "detail": "Added HYPR AgentPass, Incode Know Your Agent, and Lightspark Agent Accounts to the listings for this term."
+      },
+      {
+        "date": "2026-12-01",
+        "detail": "Added AgentPay402 MCP to the listings for this term."
+      },
+      {
+        "date": "2026-12-02",
+        "detail": "Added LianLian XWorker and Paymove Agentic Commerce to the listings for this term."
       }
     ]
   },
@@ -536,7 +556,10 @@
       "agentic-mobile-protocol",
       "visa-cli",
       "t54-trustline",
-      "shufti-know-your-agent"
+      "shufti-know-your-agent",
+      "zetrix-know-your-agent",
+      "seon-know-your-agent",
+      "oscilar-agentic-intelligence"
     ],
     "related": ["agent-id", "agent-identity", "erc-8004", "kyapay", "web-bot-auth"],
     "last_verified": "2026-11-18",
@@ -564,6 +587,10 @@
       {
         "date": "2026-11-18",
         "detail": "Added Incode Know Your Agent to the listings for this term."
+      },
+      {
+        "date": "2026-12-01",
+        "detail": "Added Zetrix Know Your Agent to the listings for this term."
       }
     ],
     "article": {
@@ -929,7 +956,7 @@
       "title": "Model Context Protocol specification",
       "url": "https://modelcontextprotocol.io/specification/2026-07-28"
     },
-    "listings": ["mcp", "personal-agent-protocol", "ucp", "gensyn", "coinbase", "robinhood", "ornn", "stripe-treasury-for-agents", "walmart-agent-gateway", "webmcp", "mercury-mcp", "infisical-agent-vault", "shop-mcp", "wavelength", "visa-intelligent-commerce", "google-connected-apps-platform", "natural-direct", "cashfree-checkout-for-agents", "kraken", "okx-agent-trade-kit", "pacifica", "tradier", "coinbase-wallet-mcp", "binance", "bitget-agent-hub", "kalshi", "idenfy-mcp", "schwab-mcp-server", "primexbt-mcp", "coinstancy-agentic-bank", "orthogonal", "scalekit-agentkit", "hypr-agentpass", "lightspark-agent-accounts"],
+    "listings": ["mcp", "personal-agent-protocol", "ucp", "gensyn", "coinbase", "robinhood", "ornn", "stripe-treasury-for-agents", "walmart-agent-gateway", "webmcp", "mercury-mcp", "infisical-agent-vault", "shop-mcp", "wavelength", "visa-intelligent-commerce", "google-connected-apps-platform", "natural-direct", "cashfree-checkout-for-agents", "kraken", "okx-agent-trade-kit", "pacifica", "tradier", "coinbase-wallet-mcp", "binance", "bitget-agent-hub", "kalshi", "idenfy-mcp", "schwab-mcp-server", "primexbt-mcp", "coinstancy-agentic-bank", "orthogonal", "scalekit-agentkit", "hypr-agentpass", "lightspark-agent-accounts", "agentpay402-mcp", "paymove-agentic-commerce", "okx-agent-payments-protocol", "choreo-cloud"],
     "related": ["json-rpc", "personal-agent-protocol", "token-exchange", "tool-call", "ucp"],
     "last_verified": "2026-11-18",
     "updates": [
@@ -964,6 +991,18 @@
       {
         "date": "2026-11-18",
         "detail": "Added Orthogonal, Scalekit AgentKit, HYPR AgentPass, and Lightspark Agent Accounts to the listings for this term."
+      },
+      {
+        "date": "2026-12-01",
+        "detail": "Added AgentPay402 MCP to the listings for this term."
+      },
+      {
+        "date": "2026-12-02",
+        "detail": "Added Paymove Agentic Commerce and OKX Agent Payments Protocol (APP) to the listings for this term."
+      },
+      {
+        "date": "2026-12-02",
+        "detail": "Added Choreo Cloud to the listings for this term."
       }
     ]
   },
@@ -1031,7 +1070,7 @@
       "title": "Coinbase documentation for how x402 works",
       "url": "https://docs.cdp.coinbase.com/x402/how-it-works"
     },
-    "listings": ["x402", "nevermined", "payai-x402-facilitator", "fireblocks-agentic-payments", "coinbase-x402-facilitator", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator", "goplausible-x402-facilitator", "built-on-stellar-x402-facilitator", "bank-of-ai-x402-facilitator"],
+    "listings": ["x402", "nevermined", "payai-x402-facilitator", "fireblocks-agentic-payments", "coinbase-x402-facilitator", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator", "goplausible-x402-facilitator", "built-on-stellar-x402-facilitator", "bank-of-ai-x402-facilitator", "blockdaemon-x402-facilitator"],
     "related": ["x402"],
     "last_verified": "2026-11-27",
     "updates": [
@@ -1050,6 +1089,10 @@
       {
         "date": "2026-11-27",
         "detail": "Added GoPlausible x402 Facilitator and Built on Stellar x402 Facilitator to the listings for this term."
+      },
+      {
+        "date": "2026-12-01",
+        "detail": "Added Blockdaemon x402 Facilitator to the listings for this term."
       }
     ]
   },
@@ -1113,7 +1156,7 @@
       "title": "LiteLLM proxy budgets",
       "url": "https://docs.litellm.ai/docs/proxy/users"
     },
-    "listings": ["litellm", "tempo-wallet", "pydantic-ai", "coinbase-agentic-wallet", "hedera-agent-accounts", "metamask-agent-wallet", "polygon-agent-cli", "stripe-link-cli", "sui-agentic-payments", "walmart-agent-gateway", "shop-mcp", "agentcard-opencommerce", "visa-intelligent-commerce", "fireblocks-agentic-payments", "sunrate-agentic-card", "binance-agentic-wallet", "rain-agent-vaults", "coinbase-wallet-mcp", "lead-agent-account-numbers", "navoka", "stripe-issuing-for-agents", "coinstancy-agentic-bank", "lightspark-agent-accounts"],
+    "listings": ["litellm", "tempo-wallet", "pydantic-ai", "coinbase-agentic-wallet", "hedera-agent-accounts", "metamask-agent-wallet", "polygon-agent-cli", "stripe-link-cli", "sui-agentic-payments", "walmart-agent-gateway", "shop-mcp", "agentcard-opencommerce", "visa-intelligent-commerce", "fireblocks-agentic-payments", "sunrate-agentic-card", "binance-agentic-wallet", "rain-agent-vaults", "coinbase-wallet-mcp", "lead-agent-account-numbers", "navoka", "stripe-issuing-for-agents", "coinstancy-agentic-bank", "lightspark-agent-accounts", "noah-agentic-finance-platform"],
     "related": ["agent-wallet", "spend-request", "approval-channel", "agent-trade-limit", "idempotency-key"],
     "last_verified": "2026-11-18",
     "updates": [
@@ -1237,7 +1280,7 @@
       "title": "Coinbase documentation for how x402 works",
       "url": "https://docs.cdp.coinbase.com/x402/how-it-works"
     },
-    "listings": ["x402", "nevermined", "coinbase-agentic-wallet", "hedera-agent-accounts", "metamask-agent-wallet", "polygon-agent-cli", "sui-agentic-payments", "mastercard-agent-pay", "concordium-agent-registry", "px402", "payai-x402-facilitator", "kite-agent-passport", "fireblocks-agentic-payments", "cloudflare-monetization-gateway", "coinbase-x402-facilitator", "binance-agentic-wallet", "circle-managed-agentic-payments", "coinbase-wallet-mcp", "coinstancy-agentic-bank", "orthogonal", "amazon-bedrock-agentcore-payments", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator", "bank-of-ai-x402-facilitator"],
+    "listings": ["x402", "nevermined", "coinbase-agentic-wallet", "hedera-agent-accounts", "metamask-agent-wallet", "polygon-agent-cli", "sui-agentic-payments", "mastercard-agent-pay", "concordium-agent-registry", "px402", "payai-x402-facilitator", "kite-agent-passport", "fireblocks-agentic-payments", "cloudflare-monetization-gateway", "coinbase-x402-facilitator", "binance-agentic-wallet", "circle-managed-agentic-payments", "coinbase-wallet-mcp", "coinstancy-agentic-bank", "orthogonal", "amazon-bedrock-agentcore-payments", "tempo-x402-facilitator", "t54-xrpl-x402-facilitator", "bank-of-ai-x402-facilitator", "blockdaemon-x402-facilitator", "agentpay402-mcp"],
     "related": ["http-402", "payment-facilitator"],
     "last_verified": "2026-11-18",
     "updates": [
@@ -1260,6 +1303,14 @@
       {
         "date": "2026-11-18",
         "detail": "Added Orthogonal, which pays per call in USDC on Base over x402, to the listings for this term."
+      },
+      {
+        "date": "2026-12-01",
+        "detail": "Added Blockdaemon x402 Facilitator to the listings for this term."
+      },
+      {
+        "date": "2026-12-01",
+        "detail": "Added AgentPay402 MCP to the listings for this term."
       }
     ]
   },
